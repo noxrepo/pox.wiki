@@ -1,5 +1,5 @@
-We're presently not really using this wiki, and are instead using the following one:
-https://openflow.stanford.edu/display/ONL/POX+Wiki
+We're presently not really using this wiki.  Instead, please refer to the POX manual:
+https://noxrepo.github.io/pox-doc/html/
 
 As other resources become available, we'll list them here.
 
